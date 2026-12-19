@@ -5,9 +5,7 @@ Hi! I'm Shikha Maurya 👋, a final-year MCA student<br><br>🔭 I'm currently w
 ## 🌐 Socials:
 
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shikhamaurya987373@gmail.com)
-
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?logo=leetcode&logoColor=black)](https://leetcode.com/u/shikha_maurya_21/)
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shikha-maurya-5189262a9/)
 
 
