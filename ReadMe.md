@@ -3,9 +3,13 @@ Hi! I'm Shikha Maurya 👋, a final-year MCA student<br><br>🔭 I'm currently w
 
 
 ## 🌐 Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shikhamaurya987373@gmail.com) 
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?logo=leetcode&logoColor=black)]([[https://leetcode.com/YOUR_USERNAME/](https://www.linkedin.com/in/shikha-maurya-5189262a9/)](https://leetcode.com/u/shikha_maurya_21/))
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/shikha-maurya-5189262a9/))
+
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shikhamaurya987373@gmail.com)
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?logo=leetcode&logoColor=black)](https://leetcode.com/u/shikha_maurya_21/)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shikha-maurya-5189262a9/)
+
 
 
 # 💻 Tech Stack:
